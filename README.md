@@ -1,20 +1,12 @@
+![Hotel Revenue Management Dashboard premium hero](assets/readme-hero.svg)
+
 # Hotel Revenue Management Dashboard
 
 > Hospitality revenue BI dashboard for occupancy, ADR, RevPAR, booking channels, room performance, and luxury hotel revenue intelligence.
 
 Built by **Arsim Shefkiu** under **FullStackWithAI**.
 
-<p align="center">
-  <img alt="Hospitality BI" src="https://img.shields.io/badge/Hospitality%20BI-Revenue%20Management-C9A646?style=for-the-badge" />
-  <img alt="Hotel Revenue" src="https://img.shields.io/badge/Hotel%20Revenue-RevPAR%20%26%20ADR-111827?style=for-the-badge" />
-  <img alt="FullStackWithAI" src="https://img.shields.io/badge/FullStackWithAI-Luxury%20Hospitality-C9A646?style=for-the-badge" />
-</p>
-
-<p align="center">
-  <a href="https://www.designhubmk.com"><strong>www.designhubmk.com</strong></a> ·
-  <strong>arsim@designhubmk.com</strong> ·
-  <a href="https://github.com/fullstackwithai"><strong>GitHub: fullstackwithai</strong></a>
-</p>
+[www.designhubmk.com](https://www.designhubmk.com) · arsim@designhubmk.com · [GitHub: fullstackwithai](https://github.com/fullstackwithai)
 
 ---
 
@@ -72,6 +64,8 @@ This repository is presented as a premium hotel revenue management dashboard for
 
 ```text
 hotel-revenue-management-dashboard/
+├── assets/
+│   └── readme-hero.svg
 ├── data/
 │   └── hotel-revenue-sample.csv
 ├── sql/
@@ -97,12 +91,6 @@ hotel-revenue-management-dashboard/
 |---|---|
 | I build revenue dashboards that turn hospitality data into clearer pricing and performance decisions. | **FullStackWithAI** represents premium portfolio work around business intelligence, polished presentation, and AI-assisted execution. |
 
-<p align="center">
-  <strong>Theme:</strong> Hospitality BI · Revenue Management · RevPAR · Hotel Performance
-</p>
+**Theme:** Hospitality BI · Revenue Management · RevPAR · Hotel Performance
 
-<p align="center">
-  <a href="https://www.designhubmk.com"><strong>www.designhubmk.com</strong></a> ·
-  <strong>arsim@designhubmk.com</strong> ·
-  <a href="https://github.com/fullstackwithai"><strong>GitHub: fullstackwithai</strong></a>
-</p>
+[www.designhubmk.com](https://www.designhubmk.com) · arsim@designhubmk.com · [GitHub: fullstackwithai](https://github.com/fullstackwithai)
