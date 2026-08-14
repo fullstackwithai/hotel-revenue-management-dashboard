@@ -1,18 +1,25 @@
-![Hotel Revenue Management Dashboard premium hero](assets/readme-hero.svg)
+<div align="center">
 
-# Hotel Revenue Management Dashboard
+# HOTEL REVENUE MANAGEMENT DASHBOARD
 
-> Hospitality revenue BI dashboard for occupancy, ADR, RevPAR, booking channels, room performance, and luxury hotel revenue intelligence.
+### Hospitality BI, RevPAR & Revenue Performance Intelligence
 
-Built by **Arsim Shefkiu** under **FullStackWithAI**.
+**Occupancy. ADR. RevPAR. Booking channels. Pricing clarity.**
 
-[www.designhubmk.com](https://www.designhubmk.com) · arsim@designhubmk.com · [GitHub: fullstackwithai](https://github.com/fullstackwithai)
+[![Portfolio](https://img.shields.io/badge/portfolio-DesignHubMK-0A66C2?style=flat-square)](https://www.designhubmk.com)
+![Focus](https://img.shields.io/badge/focus-Hospitality%20BI-C9A646?style=flat-square)
+![Analytics](https://img.shields.io/badge/analytics-RevPAR%20%2B%20Revenue-111827?style=flat-square)
+![Status](https://img.shields.io/badge/status-Portfolio%20Project-2E8B57?style=flat-square)
+
+**Occupancy to revenue clarity. Booking data to smarter hotel pricing decisions.**
+
+</div>
 
 ---
 
-## Hospitality Revenue Theme
+![Hotel Revenue Management Dashboard premium hero](assets/readme-hero.svg)
 
-> **Occupancy to revenue clarity. Booking data to smarter hotel pricing decisions.**
+## Hospitality Revenue Theme
 
 This repository is presented as a premium hotel revenue management dashboard for tracking occupancy, ADR, RevPAR, booking channel performance, room demand, and executive hospitality KPIs.
 
@@ -81,16 +88,28 @@ hotel-revenue-management-dashboard/
 
 ---
 
-## Creator & Brand
+## Author
 
-### Built by **Arsim Shefkiu** under **FullStackWithAI**
+**Arsim Shefkiu**  
+**AI Software Engineer · Full-Stack Developer · SaaS & Automation**
 
-> **Hospitality revenue theme focused on occupancy, ADR, RevPAR, booking channels, and hotel pricing intelligence.**
+Founder of **DesignHubMK**, building AI-powered software, automation systems, and full-stack digital products.
 
-| Creator Focus | Brand Positioning |
-|---|---|
-| I build revenue dashboards that turn hospitality data into clearer pricing and performance decisions. | **FullStackWithAI** represents premium portfolio work around business intelligence, polished presentation, and AI-assisted execution. |
+[![DesignHubMK](https://img.shields.io/badge/DesignHubMK-Website-555555?logo=googlechrome&logoColor=white)](https://www.designhubmk.com)
+[![Instagram](https://img.shields.io/badge/Instagram-%40designhub__mk-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/designhub_mk/)
+[![GitHub](https://img.shields.io/badge/GitHub-fullstackwithai-181717?logo=github&logoColor=white)](https://github.com/fullstackwithai)
 
-**Theme:** Hospitality BI · Revenue Management · RevPAR · Hotel Performance
+**Website:** https://www.designhubmk.com  
+**Instagram:** @designhub_mk
 
-[www.designhubmk.com](https://www.designhubmk.com) · arsim@designhubmk.com · [GitHub: fullstackwithai](https://github.com/fullstackwithai)
+---
+
+<div align="center">
+
+## Hotel Revenue Management Dashboard
+
+**Occupancy to revenue clarity. Booking data to smarter hotel pricing decisions.**
+
+Built by **Arsim Shefkiu · DesignHubMK**
+
+</div>
